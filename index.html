@@ -1,0 +1,30 @@
+<!doctype html>
+<!-- First page of the published site: what each address is. Only tools/build_practice_site.py uses this file. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>موقع التدريب على الاختبارات</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230f7a5f%22/><path d=%22M9 17l5 5 10-12%22 fill=%22none%22 stroke=%22white%22 stroke-width=%223.5%22/></svg>">
+<link rel="stylesheet" href="practice/style.css">
+<style>
+  .wrap { max-width: 1000px; margin: 0 auto; padding: 40px 20px; } .wrap > p { color: var(--soft); margin: 0 0 24px; }
+  .three { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; } .three .card { margin: 0; display: flex; flex-direction: column; } .three p { margin: 0 0 16px; flex: 1; }
+  .three a { display: inline-flex; align-items: center; align-self: start; text-decoration: none; } .wrap table { margin-top: 8px; } .wrap h2 { margin-top: 0; }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>موقع التدريب على الاختبارات</h1>
+  <p>موقع للتجربة بس. كل الأسماء والبيانات فيه وهمية، وبتفضل في متصفحك ومش بتتبعت لأي مكان. ما تكتبش فيه بيانات حقيقية.</p>
+  <div class="three">
+    <section class="card"><h2>النسخة السليمة</h2><p>نظام صغير لإدارة المتدربين والورش والطلبات. كل حاجة فيه شغالة صح.</p><a class="btn main" href="practice/">افتح النسخة السليمة</a></section>
+    <section class="card"><h2>النسخة اللي فيها عيوب</h2><p>نفس النظام وفيه 9 عيوب متزروعة. جرّب تمسكها كلها.</p><a class="btn main" href="practice-bugs/">افتح نسخة العيوب</a></section>
+    <section class="card"><h2>ساحة العناصر</h2><p>16 حاجة بتتعب أدوات الاختبار: سحب، نوافذ، صفحات جوه صفحات، وغيرها.</p><a class="btn main" href="practice/elements.html">افتح ساحة العناصر</a></section>
+  </div>
+  <section class="card" style="margin-top:16px"><h2>حسابات الدخول</h2>
+    <div class="scroll"><table><thead><tr><th>الدور</th><th>اسم المستخدم</th><th>كلمة المرور</th></tr></thead><tbody><tr><td>مدير</td><td>admin</td><td>123</td></tr><tr><td>متدرب</td><td>trainee</td><td>123</td></tr></tbody></table></div></section>
+</main>
+</body>
+</html>
