@@ -1,0 +1,50 @@
+/* Look of the practice system. Its own colours (green), so nobody mixes it up with the test tool. */
+:root { --ink:#17302b; --soft:#5a706a; --line:#d5e0dc; --bg:#f3f7f5; --brand:#0f7a5f; --brand-d:#0b5f4a; --bad:#b3261e; --ok:#14733f; }
+* { box-sizing:border-box; }
+[hidden] { display:none !important; }
+body { margin:0; font:16px/1.6 "Segoe UI",Tahoma,Arial,sans-serif; color:var(--ink); background:var(--bg); }
+h1 { font-size:24px; margin:0 0 16px; } h2 { font-size:18px; margin:0 0 12px; }
+button,input,select,textarea { font:inherit; color:inherit; }
+:focus-visible { outline:3px solid #7cc7b3; outline-offset:1px; }
+
+/* buttons */
+.btn { min-height:40px; padding:6px 16px; border:1px solid var(--line); border-radius:8px; background:#fff; cursor:pointer; }
+.btn:hover { border-color:var(--brand); }
+.btn.main { background:var(--brand); border-color:var(--brand); color:#fff; } .btn.main:hover { background:var(--brand-d); }
+.btn.small { min-height:34px; padding:3px 12px; font-size:14px; }
+.btn.del { color:var(--bad); }
+.btn:disabled { opacity:.5; cursor:not-allowed; }
+
+/* fields */
+.field { display:block; margin-bottom:14px; } .field > span { display:block; font-weight:600; margin-bottom:4px; }
+.field input,.field select,.field textarea,.bar input,.bar select { width:100%; min-height:42px; padding:6px 12px; border:1px solid #aebfb9; border-radius:8px; background:#fff; }
+.field .err { color:var(--bad); font-size:14px; font-weight:400; margin:4px 0 0; }
+.check { display:flex; gap:8px; align-items:center; margin-bottom:14px; } .check input { width:20px; height:20px; accent-color:var(--brand); }
+
+/* login */
+.login { max-width:400px; margin:8vh auto; background:#fff; border:1px solid var(--line); border-radius:14px; padding:28px; }
+.login .btn { width:100%; } .hint { color:var(--soft); font-size:14px; }
+
+/* frame: top bar, side menu, page */
+header { display:flex; align-items:center; gap:12px; padding:10px 20px; background:#fff; border-bottom:1px solid var(--line); }
+header b { font-size:18px; } header .grow { flex:1; }
+.frame { display:flex; min-height:calc(100vh - 62px); }
+.side { width:210px; flex:none; background:var(--ink); padding:14px 10px; }
+.side a { display:block; color:#dcebe6; text-decoration:none; padding:9px 14px; border-radius:8px; margin-bottom:4px; }
+.side a:hover { background:#24453d; } .side a.on { background:var(--brand); color:#fff; }
+main { flex:1; min-width:0; padding:24px; }
+.card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px; margin-bottom:18px; }
+.nums { display:flex; gap:14px; flex-wrap:wrap; } .nums div { flex:1 1 150px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:14px 18px; } .nums b { display:block; font-size:28px; }
+
+/* lists */
+.bar { display:flex; gap:12px; flex-wrap:wrap; align-items:end; margin-bottom:14px; } .bar label { flex:1 1 200px; } .bar label span { display:block; font-size:14px; font-weight:600; }
+.scroll { overflow-x:auto; } table { width:100%; border-collapse:collapse; } th,td { text-align:start; padding:10px; border-bottom:1px solid var(--line); } th { color:var(--soft); font-size:14px; } td .btn { margin-inline-end:6px; }
+.tag { white-space:nowrap; padding:2px 10px; border-radius:20px; font-size:14px; background:#e6eeeb; } .tag.good { background:#d9f2e3; color:var(--ok); } .tag.bad { background:#fbe3e1; color:var(--bad); }
+.tabs { display:flex; gap:6px; border-bottom:1px solid var(--line); margin-bottom:16px; } .tabs button { border:0; background:none; padding:10px 16px; cursor:pointer; border-bottom:3px solid transparent; } .tabs button[aria-selected=true] { border-color:var(--brand); font-weight:700; }
+.pages { display:flex; gap:10px; align-items:center; margin-top:14px; }
+
+/* window over the page, and messages */
+.modal { position:fixed; inset:0; background:#0008; display:grid; place-items:center; padding:16px; z-index:5; } .modal > div { width:min(480px,100%); max-height:92vh; overflow:auto; background:#fff; border-radius:14px; padding:22px; } .modal .end { display:flex; gap:10px; justify-content:end; }
+#toasts { position:fixed; bottom:20px; inset-inline-start:20px; display:grid; gap:8px; z-index:9; } .toast { padding:12px 18px; border-radius:10px; color:#fff; background:var(--ok); } .toast.error { background:var(--bad); }
+.alert { background:#fbe3e1; color:var(--bad); padding:10px 14px; border-radius:8px; margin-bottom:14px; }
+@media (max-width:700px) { .frame { display:block; } .side { width:auto; display:flex; overflow-x:auto; } .side a { white-space:nowrap; } main { padding:16px; } header { flex-wrap:wrap; } }

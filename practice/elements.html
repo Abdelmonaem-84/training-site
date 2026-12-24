@@ -1,0 +1,32 @@
+<!doctype html>
+<!-- ساحة العناصر: one page with the things that are hard for a test tool, each in its own card.
+     Found by running real tests on public practice sites (the-internet, demoqa, automationexercise).
+     Every control has a data-testid too, so any other tool (Selenium, Playwright ...) can use the page.
+     «اكتبها كده» is closed on purpose: its words must not be on the screen, or a check of them would pass by itself. -->
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ساحة العناصر</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%230f7a5f%22/><path d=%22M9 17l5 5 10-12%22 fill=%22none%22 stroke=%22white%22 stroke-width=%223.5%22/></svg>">
+<link rel="stylesheet" href="style.css">
+<style>
+  .top { max-width: 1200px; margin: 0 auto; padding: 24px 20px 0; } .top p { margin: 0; color: var(--soft); }
+  .grid { max-width: 1200px; margin: 0 auto; padding: 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 16px; align-items: start; }
+  .grid .card { margin: 0; } .grid h2 { margin-bottom: 10px; }
+  details { margin-top: 14px; border-top: 1px solid var(--line); padding-top: 8px; color: var(--soft); } summary { cursor: pointer; } details pre { white-space: pre-wrap; font: inherit; margin: 6px 0 0; color: var(--ink); }
+  .result { min-height: 26px; margin: 8px 0 0; font-weight: 600; } .line { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; } .line label { width: 90px; } .line input { flex: 1; min-width: 0; min-height: 40px; border: 1px solid #aebfb9; border-radius: 8px; padding: 4px 10px; }
+  .drop { position: relative; } .drop button { width: 100%; text-align: start; } .drop ul { position: absolute; z-index: 3; inset-inline: 0; margin: 4px 0 0; padding: 4px; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 20px #0002; } .drop li { padding: 8px 12px; border-radius: 6px; cursor: pointer; } .drop li:hover { background: var(--bg); }
+  .board { display: flex; gap: 10px; } .col { flex: 1; min-height: 120px; border: 2px dashed var(--line); border-radius: 10px; padding: 8px; } .col b { display: block; } .task { background: #e6f3ef; border-radius: 8px; padding: 8px 10px; margin-top: 8px; cursor: grab; }
+  .tip { position: relative; display: inline-block; } .tip span { display: none; } .tip:hover span { display: block; margin-top: 6px; }
+  iframe { width: 100%; height: 150px; border: 1px solid var(--line); border-radius: 8px; } .files { border: 2px dashed var(--line); border-radius: 10px; padding: 14px; } .hidden-file { visibility: hidden; position: absolute; }
+  .spin { display: inline-block; width: 18px; height: 18px; border: 3px solid var(--line); border-top-color: var(--brand); border-radius: 50%; animation: s 1s linear infinite; } @keyframes s { to { transform: rotate(1turn); } }
+</style>
+</head>
+<body>
+<div class="top"><h1>ساحة العناصر</h1><p>كل كارت فيه حاجة بتتعب أدوات الاختبار. جرّبها، وتحت كل واحدة تكتبها إزاي بالكلام. الصفحة بترجع لأصلها مع كل تحديث.</p></div>
+<div class="grid" id="grid"></div>
+<script src="elements_tests.js"></script>
+<script src="elements.js"></script>
+</body>
+</html>
